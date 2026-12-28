@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "zip": "DT-MFD-0.5.0.zip",
-  "sha256": "0f51a2919958ea99e8d39e7d5cab5e2069ca0af50f6b7e73bad00bfacbf4d2e2",
-  "notes": "New: grade stick page, PC window, number pad for the code and update notices."
+  "version": "0.6.0",
+  "zip": "DT-MFD-0.6.0.zip",
+  "sha256": "04a66ce7b195534eefcba010826e934ea5441a6a55c9834ffd59a646e33883ce",
+  "notes": "New: panels that look like the real machines, levers that follow your finger, and the right panel opens when you get in."
 }
