@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "zip": "DT-MFD-0.8.0.zip",
-  "sha256": "5fbca128bc9a99850d3bc0830522cfc3a7a00c128489f13f5514a318dcc1ebdb",
-  "notes": "New: levers that move with your own joysticks, a Grade area wheel on the pad, and Select, Set and a fine scroll wheel for grade sticks."
+  "version": "0.10.0",
+  "zip": "DT-MFD-0.10.0.zip",
+  "sha256": "d084eb48008a3ee8a68e50173c10e6e16513c52b964dcdb0de36f937f19194da",
+  "notes": "New: every panel fits the iPad without scrolling or zooming, a Grade screen for third person, joystick buttons in Change key, a home screen icon, and a user guide with film and PDF."
 }
