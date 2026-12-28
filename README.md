@@ -6,8 +6,8 @@ A touch panel for Dirt Town. It runs on the gaming PC and opens in the browser o
 
 1. Install [Node.js](https://nodejs.org) (LTS) on the gaming PC.
 2. Download the newest `DT-MFD-*.zip` from this page and unpack it, for example to `C:\DT-MFD`.
-3. Run `Start-DT-MFD.bat`, open the address it shows on your tablet and type the code.
+3. Run `Start-DT-MFD.bat`. A window shows an address and a code. Open the address on your tablet and type the code.
 
 ## Update
 
-Open Settings in DT-MFD and press **Update now** when a new version is ready. Your keys and settings are kept.
+DT-MFD shows a notice on the tablet and on the PC when a new version is ready. Press **Update now**. Your keys and settings are kept.
