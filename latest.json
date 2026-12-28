@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "zip": "DT-MFD-0.6.0.zip",
-  "sha256": "04a66ce7b195534eefcba010826e934ea5441a6a55c9834ffd59a646e33883ce",
-  "notes": "New: panels that look like the real machines, levers that follow your finger, and the right panel opens when you get in."
+  "version": "0.8.0",
+  "zip": "DT-MFD-0.8.0.zip",
+  "sha256": "5fbca128bc9a99850d3bc0830522cfc3a7a00c128489f13f5514a318dcc1ebdb",
+  "notes": "New: levers that move with your own joysticks, a Grade area wheel on the pad, and Select, Set and a fine scroll wheel for grade sticks."
 }
