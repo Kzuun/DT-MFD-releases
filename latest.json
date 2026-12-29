@@ -1,6 +1,6 @@
 {
-  "version": "0.12.0",
-  "zip": "DT-MFD-0.12.0.zip",
-  "sha256": "b2526ea37ce5b1a8beefc9420ce03260d8109fe7b6a9ec1e3ab123101e979701",
-  "notes": "New: tablets suggest the home screen for full screen, and smooth levers as an optional extra you add in the PC window. Fixed: Send to game had arm in and arm out the wrong way round."
+  "version": "0.12.1",
+  "zip": "DT-MFD-0.12.1.zip",
+  "sha256": "01b28024090f7d9ea7450d06d1f6e9d590bb75bb67eec15da36d8863212aa814",
+  "notes": "New in 0.12: tablets suggest the home screen for full screen, smooth levers as an optional extra you add in the PC window, and a Ko-fi button there. Fixed: Send to game had arm in and arm out the wrong way round."
 }
