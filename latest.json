@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "zip": "DT-MFD-0.10.0.zip",
-  "sha256": "d084eb48008a3ee8a68e50173c10e6e16513c52b964dcdb0de36f937f19194da",
-  "notes": "New: every panel fits the iPad without scrolling or zooming, a Grade screen for third person, joystick buttons in Change key, a home screen icon, and a user guide with film and PDF."
+  "version": "0.12.0",
+  "zip": "DT-MFD-0.12.0.zip",
+  "sha256": "b2526ea37ce5b1a8beefc9420ce03260d8109fe7b6a9ec1e3ab123101e979701",
+  "notes": "New: tablets suggest the home screen for full screen, and smooth levers as an optional extra you add in the PC window. Fixed: Send to game had arm in and arm out the wrong way round."
 }
